@@ -30,6 +30,12 @@ module.exports = [
   },
   {
     type: 'input',
+    name: 'actionsSync.checkpointMod',
+    message: 'Upsert the checkpoint each X persists',
+    default: 1000,
+  },
+  {
+    type: 'input',
     name: 'actionsSync.bootstrapLimit',
     massage: 'bootstrap needed if the distance is more than this value',
     default: 20000,
